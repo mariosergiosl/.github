@@ -44,7 +44,7 @@
 </p>
 
 <p>
-  <a href="https://mariosergiosl.github.io/sys-inspector/">Website</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/releases">Releases</a> &middot; <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">OBS</a> &middot; <a href="https://pypi.org/project/sys-inspector/">PyPI</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Segurança</a><br>
+  <a href="https://mariosergiosl.github.io/sys-inspector/">Website</a> &middot; <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/inicio-rapido.md">Documentação</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/releases">Releases</a> &middot; <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">OBS</a> &middot; <a href="https://pypi.org/project/sys-inspector/">PyPI</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Segurança</a><br>
   <a href="https://github.com/mariosergiosl/sys-inspector/releases"><img src="https://img.shields.io/github/v/release/mariosergiosl/sys-inspector?style=flat-square&color=5b9bff" alt="Release"></a>
   <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector"><img src="https://build.opensuse.org/projects/home:mariosergiosl:sys-inspector/packages/sys-inspector/badge.svg" alt="OBS Build Status"></a>
   <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&style=flat-square&label=ci" alt="CI"></a>
