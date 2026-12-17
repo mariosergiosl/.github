@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" role="img" aria-label="02 / ACTIVE PROJECTS">
+  <rect width="1200" height="48" fill="#111111" rx="6"/>
+  <rect x="0.5" y="0.5" width="1199" height="47" fill="none" stroke="#262626" stroke-width="1" rx="6"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="1.4" font-weight="700">
+    <tspan fill="#5b9bff">02 /</tspan><tspan fill="#f5f5f5"> ACTIVE PROJECTS</tspan>
+  </text>
+</svg>

@@ -1,116 +1,198 @@
-# Mario Luz - Systems Architecture & Digital Forensics
+<p align="center">
+  <strong>Language / Idioma:</strong> English | <a href="README.pt-BR.md">Português</a>
+</p>
 
-**Language / Idioma:** [🇺🇸 English](README.md) | [🇧🇷 Português](README.pt-BR.md)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mariosergiosl/"><img src="https://img.shields.io/badge/LinkedIn-mariosergiosl-1f242c?style=flat-square&labelColor=161616" alt="LinkedIn"></a>
+  <a href="https://nordico.club"><img src="https://img.shields.io/badge/Website-nordico.club-1f242c?style=flat-square&labelColor=161616" alt="Nordico Club"></a>
+  <a href="http://lattes.cnpq.br/2504292559472109"><img src="https://img.shields.io/badge/CNPq-Lattes-1f242c?style=flat-square&labelColor=161616" alt="Lattes"></a>
+  <a href="https://orcid.org/0009-0006-3750-1871"><img src="https://img.shields.io/badge/ORCID-0009--0006--3750--1871-1f242c?style=flat-square&labelColor=161616" alt="ORCID"></a>
+</p>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![eBPF](https://img.shields.io/badge/eBPF-FF6600?style=for-the-badge&logo=linux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Forensics](https://img.shields.io/badge/Digital_Forensics-000000?style=for-the-badge&logo=security&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/section-01-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/section-01-en-light.svg">
+  <img alt="01 / Focus Domains" src="../assets/section-01-en-dark.svg" width="100%">
+</picture>
 
-## ⚙️ About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/banner-light.svg">
+  <img alt="Focus Domains Cards" src="../assets/banner-dark.svg" width="100%">
+</picture>
 
-I am a Systems Engineer with over 25 years of experience engineering complex IT infrastructures and an **Independent Court-Appointed Digital and Computer Forensics Expert (Expert Witness)** for the Court of Justice of the Federal District and Territories (TJDFT).
+<br>
 
-My focus is on solving high-availability architecture challenges and extracting ground-truth data directly from the OS kernel, bypassing user-space limitations.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/section-02-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/section-02-en-light.svg">
+  <img alt="02 / Active Projects" src="../assets/section-02-en-dark.svg" width="100%">
+</picture>
 
-* 🔭 **Currently building:** [`sys-inspector`](https://github.com/mariosergiosl/sys-inspector) – an advanced observability and forensic tool powered by eBPF.
-* 🏛️ **Forensics:** Active member of APECOF (National Association of Forensic Computing Experts).
-* 📡 **Telemetry:** [LinkedIn](https://www.linkedin.com/in/mariosergiosl/) | [Nordico Club](https://nordico.club) | [Lattes](http://lattes.cnpq.br/2504292559472109) | [ORCID](https://orcid.org/0009-0006-3750-1871)
+<a href="https://github.com/mariosergiosl/sys-inspector">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/project-sys-inspector-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/project-sys-inspector-en-light.svg">
+  <img alt="Sys-Inspector" src="../assets/project-sys-inspector-en-dark.svg" width="100%">
+</picture>
+</a>
 
-## 🚀 Highlighted Projects
+<p>
+  <a href="https://mariosergiosl.github.io/sys-inspector/">Website</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/releases">Releases</a> &middot; <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">OBS</a> &middot; <a href="https://pypi.org/project/sys-inspector/">PyPI</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Security</a><br>
+  <a href="https://github.com/mariosergiosl/sys-inspector/releases"><img src="https://img.shields.io/github/v/release/mariosergiosl/sys-inspector?style=flat-square&color=5b9bff" alt="Release"></a>
+  <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector"><img src="https://build.opensuse.org/projects/home:mariosergiosl:sys-inspector/packages/sys-inspector/badge.svg" alt="OBS Build Status"></a>
+  <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&style=flat-square&label=ci" alt="CI"></a>
+  <a href="https://pypi.org/project/sys-inspector/"><img src="https://img.shields.io/pypi/v/sys-inspector?style=flat-square" alt="PyPI"></a>
+  <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-2563eb?style=flat-square" alt="AGPL-3.0-only"></a>
+  <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7?style=flat-square" alt="13 Linux Distros"></a>
+</p>
 
-### [Sys-Inspector](https://github.com/mariosergiosl/sys-inspector)
+<a href="https://github.com/mariosergiosl/update_dmi_tag">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/project-update-dmi-tag-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/project-update-dmi-tag-en-light.svg">
+  <img alt="Update DMI Tag" src="../assets/project-update-dmi-tag-en-dark.svg" width="100%">
+</picture>
+</a>
 
-*eBPF tool for real-time monitoring of processes and system calls on Linux.*
+<p>
+  <a href="https://github.com/mariosergiosl/update_dmi_tag">Repository</a> &middot; <a href="https://github.com/mariosergiosl/update_dmi_tag/releases">Releases</a> &middot; <a href="https://github.com/mariosergiosl/amibios_dmi">Kernel Module (amibios_dmi)</a><br>
+  <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/version-2.3.8-5b9bff?style=flat-square" alt="Version 2.3.8"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.6%2B-2563eb?style=flat-square" alt="Python 3.6+"></a>
+  <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/license-GPL--3.0--only-16a34a?style=flat-square" alt="GPL-3.0-only"></a>
+  <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/platform-SLES%20%7C%20SLED%20%7C%20openSUSE-73ba25?style=flat-square" alt="SUSE Linux"></a>
+</p>
 
-[![OBS Build Status](https://build.opensuse.org/projects/home:mariosergiosl:sys-inspector/packages/sys-inspector/badge.svg)](https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector)
-[![PyPI version](https://img.shields.io/pypi/v/sys-inspector.svg)](https://pypi.org/project/sys-inspector/)
-[![GitHub Release](https://img.shields.io/github/v/release/mariosergiosl/sys-inspector)](https://github.com/mariosergiosl/sys-inspector/releases)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Python 3.6+](https://img.shields.io/badge/python-3.6+-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform: Linux](https://img.shields.io/badge/platform-linux-green.svg?logo=linux&logoColor=white)](https://www.kernel.org/)
-[![GitHub Stars](https://img.shields.io/github/stars/mariosergiosl/sys-inspector?style=social)](https://github.com/mariosergiosl/sys-inspector/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mariosergiosl/sys-inspector?style=social)](https://github.com/mariosergiosl/sys-inspector/network/members)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main)](https://github.com/mariosergiosl/sys-inspector/actions)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Issues](https://img.shields.io/github/issues/mariosergiosl/sys-inspector)](https://github.com/mariosergiosl/sys-inspector/issues)
-[![Code Size](https://img.shields.io/github/languages/code-size/mariosergiosl/sys-inspector)](https://github.com/mariosergiosl/sys-inspector)
-[![Last Commit](https://img.shields.io/github/last-commit/mariosergiosl/sys-inspector)](https://github.com/mariosergiosl/sys-inspector/commits/main)
-![Code Quality](https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml/badge.svg)
+<br>
 
-### [AMIBIOS DMI Update Driver](https://github.com/mariosergiosl/amibios_dmi)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/section-03-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/section-03-en-light.svg">
+  <img alt="03 / Tools and Reference Labs" src="../assets/section-03-en-dark.svg" width="100%">
+</picture>
 
-*Linux kernel module to update DMI/SMBIOS information in AMI BIOS via System Management Interrupt (SMI) calls. Backported and modernized for kernels 5.14 to 6.4+.*
+<p align="center">
+<a href="https://github.com/mariosergiosl/boot_phase_capture">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-boot-phase-capture-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-boot-phase-capture-en-light.svg">
+  <img alt="boot_phase_capture" src="../assets/repo-boot-phase-capture-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/selinux-avc-audit-analyzer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-selinux-avc-audit-analyzer-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-selinux-avc-audit-analyzer-en-light.svg">
+  <img alt="selinux-avc-audit-analyzer" src="../assets/repo-selinux-avc-audit-analyzer-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>
 
-[![License: GPL v2](https://img.shields.io/badge/License-GPLv2-green.svg)](https://github.com/mariosergiosl/amibios_dmi/blob/main/COPYING)
-[![Language: C](https://img.shields.io/badge/Language-C-blue.svg)](https://github.com/mariosergiosl/amibios_dmi)
-[![Platform: Linux](https://img.shields.io/badge/platform-linux-green.svg?logo=linux&logoColor=white)](https://www.kernel.org/)
-![SLES](https://img.shields.io/badge/Tested%20on-SLES%2012%20SP5%20%7C%2015%20SP5--SP7-73ba25)
-![Kernel](https://img.shields.io/badge/Kernel-5.14%20%7C%206.4-blue)
-[![GitHub Stars](https://img.shields.io/github/stars/mariosergiosl/amibios_dmi?style=social)](https://github.com/mariosergiosl/amibios_dmi/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mariosergiosl/amibios_dmi?style=social)](https://github.com/mariosergiosl/amibios_dmi/network/members)
-[![Issues](https://img.shields.io/github/issues/mariosergiosl/amibios_dmi)](https://github.com/mariosergiosl/amibios_dmi/issues)
+<p align="center">
+<a href="https://github.com/mariosergiosl/memusage">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-memusage-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-memusage-en-light.svg">
+  <img alt="memusage" src="../assets/repo-memusage-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/uefi-assettag-injector">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-uefi-assettag-injector-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-uefi-assettag-injector-en-light.svg">
+  <img alt="uefi-assettag-injector" src="../assets/repo-uefi-assettag-injector-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>
 
-### [Memusage](https://github.com/mariosergiosl/memusage)
+<p align="center">
+<a href="https://github.com/mariosergiosl/amibios_dmi">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-amibios-dmi-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-amibios-dmi-en-light.svg">
+  <img alt="amibios_dmi" src="../assets/repo-amibios-dmi-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/8021x-eap-tls-lab">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-8021x-eap-tls-lab-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-8021x-eap-tls-lab-en-light.svg">
+  <img alt="8021x-eap-tls-lab" src="../assets/repo-8021x-eap-tls-lab-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>
 
-*Python tool for monitoring memory usage and processes on Linux.*
+<p align="center">
+<a href="https://github.com/mariosergiosl/8021x-eap-tls-ibmtss">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-8021x-eap-tls-ibmtss-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-8021x-eap-tls-ibmtss-en-light.svg">
+  <img alt="8021x-eap-tls-ibmtss" src="../assets/repo-8021x-eap-tls-ibmtss-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/tpm2-tss-engine">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-tpm2-tss-engine-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-tpm2-tss-engine-en-light.svg">
+  <img alt="tpm2-tss-engine" src="../assets/repo-tpm2-tss-engine-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>
 
-[![Platform: Linux](https://img.shields.io/badge/platform-linux-green.svg?logo=linux&logoColor=white)](https://www.kernel.org/)
-[![GitHub Stars](https://img.shields.io/github/stars/mariosergiosl/memusage?style=social)](https://github.com/mariosergiosl/memusage/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mariosergiosl/memusage?style=social)](https://github.com/mariosergiosl/memusage/network/members)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/mariosergiosl/memusage/ci.yml?branch=main)](https://github.com/mariosergiosl/memusage/actions)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Issues](https://img.shields.io/github/issues/mariosergiosl/memusage)](https://github.com/mariosergiosl/memusage/issues)
-[![Code Size](https://img.shields.io/github/languages/code-size/mariosergiosl/memusage)](https://github.com/mariosergiosl/memusage)
-[![Last Commit](https://img.shields.io/github/last-commit/mariosergiosl/memusage)](https://github.com/mariosergiosl/memusage/commits/main)
-![Code Quality](https://github.com/mariosergiosl/memusage/actions/workflows/ci.yml/badge.svg)
+<p align="center">
+<a href="https://github.com/mariosergiosl/obs-sles16">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-obs-sles16-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-obs-sles16-en-light.svg">
+  <img alt="obs-sles16" src="../assets/repo-obs-sles16-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/obs-sles16-multinode">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-obs-sles16-multinode-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-obs-sles16-multinode-en-light.svg">
+  <img alt="obs-sles16-multinode" src="../assets/repo-obs-sles16-multinode-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>
 
-### [SUSE Manager Client Cleanup](https://github.com/mariosergiosl/susemanager-client-cleanup)
+<p align="center">
+<a href="https://github.com/mariosergiosl/susemanager-client-cleanup">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-susemanager-client-cleanup-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-susemanager-client-cleanup-en-light.svg">
+  <img alt="susemanager-client-cleanup" src="../assets/repo-susemanager-client-cleanup-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/smlm5">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-smlm5-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-smlm5-en-light.svg">
+  <img alt="smlm5" src="../assets/repo-smlm5-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>
 
-*Script to optimize client cleanup in SUSE Manager.*
-
-[![Platform: Linux](https://img.shields.io/badge/platform-linux-green.svg?logo=linux&logoColor=white)](https://www.kernel.org/)
-[![GitHub Stars](https://img.shields.io/github/stars/mariosergiosl/susemanager-client-cleanup?style=social)](https://github.com/mariosergiosl/susemanager-client-cleanup/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mariosergiosl/susemanager-client-cleanup?style=social)](https://github.com/mariosergiosl/susemanager-client-cleanup/network/members)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/mariosergiosl/susemanager-client-cleanup/ci.yml?branch=main)](https://github.com/mariosergiosl/susemanager-client-cleanup/actions)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Issues](https://img.shields.io/github/issues/mariosergiosl/susemanager-client-cleanup)](https://github.com/mariosergiosl/susemanager-client-cleanup/issues)
-[![Code Size](https://img.shields.io/github/languages/code-size/mariosergiosl/susemanager-client-cleanup)](https://github.com/mariosergiosl/susemanager-client-cleanup)
-[![Last Commit](https://img.shields.io/github/last-commit/mariosergiosl/susemanager-client-cleanup)](https://github.com/mariosergiosl/susemanager-client-cleanup/commits/main)
-![Code Quality](https://github.com/mariosergiosl/susemanager-client-cleanup/actions/workflows/ci.yml/badge.svg)
-
-### [Salt Master with Podman](https://github.com/mariosergiosl/salt-master)
-
-*Complete guide for SaltStack v3007 on openSUSE Leap 15.6 with SSH/API.*
-
-[![Platform: Linux](https://img.shields.io/badge/platform-linux-green.svg?logo=linux&logoColor=white)](https://www.kernel.org/)
-[![GitHub Stars](https://img.shields.io/github/stars/mariosergiosl/salt-master?style=social)](https://github.com/mariosergiosl/salt-master/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mariosergiosl/salt-master?style=social)](https://github.com/mariosergiosl/salt-master/network/members)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/mariosergiosl/salt-master/ci.yml?branch=main)](https://github.com/mariosergiosl/salt-master/actions)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Issues](https://img.shields.io/github/issues/mariosergiosl/salt-master)](https://github.com/mariosergiosl/salt-master/issues)
-[![Code Size](https://img.shields.io/github/languages/code-size/mariosergiosl/salt-master)](https://github.com/mariosergiosl/salt-master)
-[![Last Commit](https://img.shields.io/github/last-commit/mariosergiosl/salt-master)](https://github.com/mariosergiosl/salt-master/commits/main)
-![Code Quality](https://github.com/mariosergiosl/salt-master/actions/workflows/ci.yml/badge.svg)
-
-### [K3D Kubernetes Setup](https://github.com/mariosergiosl/k3d)
-
-*Configurations for K3s clusters with Podman.*
-
-[![Platform: Linux](https://img.shields.io/badge/platform-linux-green.svg?logo=linux&logoColor=white)](https://www.kernel.org/)
-[![GitHub Stars](https://img.shields.io/github/stars/mariosergiosl/k3d?style=social)](https://github.com/mariosergiosl/k3d/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/mariosergiosl/k3d?style=social)](https://github.com/mariosergiosl/k3d/network/members)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/mariosergiosl/k3d/ci.yml?branch=main)](https://github.com/mariosergiosl/k3d/actions)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Issues](https://img.shields.io/github/issues/mariosergiosl/k3d)](https://github.com/mariosergiosl/k3d/issues)
-[![Code Size](https://img.shields.io/github/languages/code-size/mariosergiosl/k3d)](https://github.com/mariosergiosl/k3d)
-[![Last Commit](https://img.shields.io/github/last-commit/mariosergiosl/k3d)](https://github.com/mariosergiosl/k3d/commits/main)
-![Code Quality](https://github.com/mariosergiosl/k3d/actions/workflows/ci.yml/badge.svg)
-
-## 📊 Activity Matrix
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mariosergiosl&theme=radical)
-
----
-*Building systems that scale flawlessly and uncovering truth where others see only noise.*
-
+<p align="center">
+<a href="https://github.com/mariosergiosl/TimeStamp">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-timestamp-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-timestamp-en-light.svg">
+  <img alt="TimeStamp" src="../assets/repo-timestamp-en-dark.svg" width="49%">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/mariosergiosl/EnvRealm">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-envrealm-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-envrealm-en-light.svg">
+  <img alt="EnvRealm" src="../assets/repo-envrealm-en-dark.svg" width="49%">
+</picture>
+</a>
+</p>

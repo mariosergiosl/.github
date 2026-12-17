@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 208" width="1200" height="208" role="img" aria-label="Sys-Inspector eBPF Forensics">
+  <rect width="1200" height="208" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" rx="6"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#d97706" rx="1.5"/>
+
+  <!-- Top meta line -->
+  <rect x="28" y="21" width="11" height="11" fill="#d97706" rx="2"/>
+  <text x="50" y="32" fill="#d97706" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1.3">KERNEL OBSERVABILITY &amp; FORENSIC CUSTODY</text>
+  <rect x="926" y="16" width="246" height="28" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="1049" y="35" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="0.8">v1.4.1 · AGPL-3.0-ONLY</text>
+
+  <!-- Title -->
+  <text x="28" y="80" font-family="'Archivo', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.6">
+    <tspan fill="#111111">Sys-Inspector </tspan><tspan fill="#d97706">eBPF Forensics</tspan>
+  </text>
+
+  <!-- Description -->
+  <text x="28" y="112" fill="#374151" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">Linux forensic observability, runtime telemetry, execution-aware vulnerability prioritization and compliance.</text>
+  <text x="28" y="136" fill="#374151" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">44 eBPF probes (CO-RE + BCC), RSA-PSS + RFC 3161 custody, OVAL + KEV/EPSS, OpenSCAP and 28 reports.</text>
+
+  <!-- Pills and CTA -->
+  <rect x="28" y="154" width="149" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="102.5" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">44 eBPF Probes</text>
+  <rect x="187" y="154" width="122" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="248.0" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">CO-RE + BCC</text>
+  <rect x="319" y="154" width="86" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="362.0" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">RSA-PSS</text>
+  <rect x="415" y="154" width="95" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="462.5" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">RFC 3161</text>
+  <rect x="520" y="154" width="113" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="576.5" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">OVAL + KEV</text>
+  <rect x="643" y="154" width="95" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="690.5" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">OpenSCAP</text>
+  <rect x="748" y="154" width="104" height="30" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="800.0" y="174" text-anchor="middle" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600">OBS + OCI</text>
+  <text x="1172" y="174" text-anchor="end" fill="#d97706" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700" letter-spacing="1">OPEN REPOSITORY &#8599;</text>
+</svg>

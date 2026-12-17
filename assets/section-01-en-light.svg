@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" role="img" aria-label="01 / FOCUS DOMAINS">
+  <rect width="1200" height="48" fill="#f8f9fa" rx="6"/>
+  <rect x="0.5" y="0.5" width="1199" height="47" fill="none" stroke="#d4d4d8" stroke-width="1" rx="6"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="1.4" font-weight="700">
+    <tspan fill="#1d4ed8">01 /</tspan><tspan fill="#111111"> FOCUS DOMAINS</tspan>
+  </text>
+</svg>
