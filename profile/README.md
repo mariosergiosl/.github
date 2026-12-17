@@ -37,7 +37,7 @@
 <table>
   <thead>
     <tr>
-      <th align="left">
+      <th align="left" colspan="4">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-02-en-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-02-en-light.png">
@@ -48,7 +48,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>
+      <td colspan="4">
         <a href="https://github.com/mariosergiosl/sys-inspector">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-sys-inspector-en-dark.png">
@@ -57,57 +57,59 @@
 </picture>
         </a>
         <p>
-          <a href="https://github.com/mariosergiosl/sys-inspector/releases"><img src="https://img.shields.io/github/v/release/mariosergiosl/sys-inspector?style=flat-square&color=5b9bff" alt="Release"></a>
-          <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector"><img src="https://build.opensuse.org/projects/home:mariosergiosl:sys-inspector/packages/sys-inspector/badge.png" alt="OBS Build Status"></a>
-          <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&style=flat-square&label=ci" alt="CI"></a>
-          <a href="https://pypi.org/project/sys-inspector/"><img src="https://img.shields.io/pypi/v/sys-inspector?style=flat-square" alt="PyPI"></a>
-          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-2563eb?style=flat-square" alt="AGPL-3.0-only"></a>
-          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7?style=flat-square" alt="13 Linux Distros"></a>
+          <a href="https://github.com/mariosergiosl/sys-inspector/releases"><img src="https://img.shields.io/github/v/release/mariosergiosl/sys-inspector?color=5b9bff" alt="Release"></a>
+          <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector"><img src="https://img.shields.io/badge/OBS-RPM%20%7C%20DEB-73ba25" alt="OBS RPM and DEB"></a>
+          <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&label=ci" alt="CI"></a>
+          <a href="https://pypi.org/project/sys-inspector/"><img src="https://img.shields.io/pypi/v/sys-inspector.svg" alt="PyPI"></a>
+          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-2563eb" alt="AGPL-3.0-only"></a>
+          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7" alt="13 Linux Distros"></a>
         </p>
-        <table>
-          <thead>
-            <tr>
-              <th align="left"><sub><code>OFFICIAL DOCUMENTATION (V2.0.0)</code></sub></th>
-              <th align="left"><sub><code>GUIDES &amp; REFERENCE</code></sub></th>
-              <th align="left"><sub><code>DISTRIBUTION &amp; GOVERNANCE</code></sub></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td valign="top">
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/quick-start.md">Quick Start</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/report-interface.md">Report Interface</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/forensic-methodology-and-capture.md">Forensic Methodology</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/standards-compliance.md">Standards &amp; Compliance</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/architecture-decisions.md">Architecture Decisions (ADR)</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/infrastructure-requirements-and-sizing.md">Infrastructure &amp; Sizing</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/operator-manual.md">Operator Manual &amp; Playbooks</a>
-              </td>
-              <td valign="top">
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/installation-configuration-guide.md">Installation &amp; Configuration</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/reporting-engine.md">Reporting Engine</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/security-and-auditing.md">Security &amp; Auditing</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/api-and-integrations.md">Public API &amp; Integrations</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/teams-and-use-cases.md">Security Teams &amp; Use Cases</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/test-matrix.md">Test Matrix (13 Distros)</a><br>
-                <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/configuration-and-cli-reference.md">Config &amp; CLI Reference</a>
-              </td>
-              <td valign="top">
-                <a href="https://mariosergiosl.github.io/sys-inspector/">Official Website</a><br>
-                <a href="https://github.com/mariosergiosl/sys-inspector/releases">GitHub Releases</a><br>
-                <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">openSUSE Build Service</a><br>
-                <a href="https://pypi.org/project/sys-inspector/">PyPI</a><br>
-                <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/CHANGELOG.md">Changelog</a><br>
-                <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md">License (AGPL-3.0-only)</a><br>
-                <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Security Policy</a>
-              </td>
-            </tr>
-          </tbody>
-        </table>
       </td>
     </tr>
     <tr>
-      <td>
+      <th align="left" width="25%">DOCUMENTATION (V2.0.0)</th>
+      <th align="left" width="25%">GUIDES &amp; REFERENCE</th>
+      <th align="left" width="25%">DISTRIBUTION</th>
+      <th align="left" width="25%">GOVERNANCE</th>
+    </tr>
+    <tr>
+      <td valign="top">
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/quick-start.md">Quick Start</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/report-interface.md">Report Interface</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/forensic-methodology-and-capture.md">Forensic Methodology</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/standards-compliance.md">Standards &amp; Compliance</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/architecture-decisions.md">Architecture Decisions</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/infrastructure-requirements-and-sizing.md">Infrastructure &amp; Sizing</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/operator-manual.md">Operator Manual</a>
+      </td>
+      <td valign="top">
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/installation-configuration-guide.md">Installation &amp; Config</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/reporting-engine.md">Reporting Engine</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/security-and-auditing.md">Security &amp; Auditing</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/api-and-integrations.md">API &amp; Integrations</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/teams-and-use-cases.md">Teams &amp; Use Cases</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/test-matrix.md">Test Matrix (13 Distros)</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/configuration-and-cli-reference.md">Config &amp; CLI Reference</a>
+      </td>
+      <td valign="top">
+        <a href="https://mariosergiosl.github.io/sys-inspector/">Official Website</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/releases">GitHub Releases</a><br>
+        <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">openSUSE Build Service</a><br>
+        <a href="https://pypi.org/project/sys-inspector/">PyPI</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/tree/main/examples/lab-vagrant">Vagrant Lab</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/ROADMAP.md">Roadmap</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/CHANGELOG.md">Changelog</a>
+      </td>
+      <td valign="top">
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md">License (AGPL-3.0-only)</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/CLA.md">Contributor License (CLA)</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/TRADEMARK.md">Trademark Policy</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Security Policy</a><br>
+        <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/CONTRIBUTING.md">Contributing Guide</a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="4">
         <a href="https://github.com/mariosergiosl/update_dmi_tag">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-update-dmi-tag-en-dark.png">
@@ -116,31 +118,25 @@
 </picture>
         </a>
         <p>
-          <a href="https://github.com/mariosergiosl/update_dmi_tag/releases"><img src="https://img.shields.io/badge/version-2.3.8-5b9bff?style=flat-square" alt="Version 2.3.8"></a>
-          <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.6%2B-2563eb?style=flat-square" alt="Python 3.6+"></a>
-          <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/license-GPL--3.0--only-16a34a?style=flat-square" alt="GPL-3.0-only"></a>
-          <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/platform-SLES%20%7C%20SLED%20%7C%20openSUSE-73ba25?style=flat-square" alt="SUSE Linux"></a>
+          <a href="https://github.com/mariosergiosl/update_dmi_tag/releases"><img src="https://img.shields.io/badge/version-2.3.8-5b9bff" alt="Version 2.3.8"></a>
+          <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.6%2B-2563eb" alt="Python 3.6+"></a>
+          <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/license-GPL--3.0--only-16a34a" alt="GPL-3.0-only"></a>
+          <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/platform-SLES%20%7C%20SLED%20%7C%20openSUSE-73ba25" alt="SUSE Linux"></a>
         </p>
-        <table>
-          <thead>
-            <tr>
-              <th align="left"><sub><code>PROJECT &amp; RELEASES</code></sub></th>
-              <th align="left"><sub><code>RELATED &amp; GOVERNANCE</code></sub></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td valign="top">
-                <a href="https://github.com/mariosergiosl/update_dmi_tag">Repository</a><br>
-                <a href="https://github.com/mariosergiosl/update_dmi_tag/releases">GitHub Releases</a>
-              </td>
-              <td valign="top">
-                <a href="https://github.com/mariosergiosl/amibios_dmi">Kernel Module (amibios_dmi)</a><br>
-                <a href="https://github.com/mariosergiosl/update_dmi_tag">License (GPL-3.0-only)</a>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+      </td>
+    </tr>
+    <tr>
+      <th align="left" colspan="2" width="50%">PROJECT &amp; RELEASES</th>
+      <th align="left" colspan="2" width="50%">RELATED &amp; GOVERNANCE</th>
+    </tr>
+    <tr>
+      <td valign="top" colspan="2">
+        <a href="https://github.com/mariosergiosl/update_dmi_tag">Repository</a><br>
+        <a href="https://github.com/mariosergiosl/update_dmi_tag/releases">GitHub Releases</a>
+      </td>
+      <td valign="top" colspan="2">
+        <a href="https://github.com/mariosergiosl/amibios_dmi">Kernel Module (amibios_dmi)</a><br>
+        <a href="https://github.com/mariosergiosl/update_dmi_tag">License (GPL-3.0-only)</a>
       </td>
     </tr>
   </tbody>
