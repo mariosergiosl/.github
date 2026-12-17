@@ -9,33 +9,39 @@
   <a href="https://orcid.org/0009-0006-3750-1871"><img src="https://img.shields.io/badge/ORCID-0009--0006--3750--1871-1f242c?style=flat-square&labelColor=161616" alt="ORCID"></a>
 </p>
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/section-01-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/section-01-en-light.svg">
-  <img alt="01 / Focus Domains" src="../assets/section-01-en-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-01-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-01-en-light.svg">
+  <img alt="01 / Focus Domains" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-01-en-dark.svg" width="100%">
 </picture>
+</p>
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/banner-light.svg">
-  <img alt="Focus Domains Cards" src="../assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/banner-light.svg">
+  <img alt="Focus Domains Cards" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/banner-dark.svg" width="100%">
 </picture>
+</p>
 
-<br>
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/section-02-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/section-02-en-light.svg">
-  <img alt="02 / Active Projects" src="../assets/section-02-en-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-02-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-02-en-light.svg">
+  <img alt="02 / Active Projects" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-02-en-dark.svg" width="100%">
 </picture>
+</p>
 
+<p>
 <a href="https://github.com/mariosergiosl/sys-inspector">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/project-sys-inspector-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/project-sys-inspector-en-light.svg">
-  <img alt="Sys-Inspector" src="../assets/project-sys-inspector-en-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-sys-inspector-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-sys-inspector-en-light.svg">
+  <img alt="Sys-Inspector" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-sys-inspector-en-dark.svg" width="100%">
 </picture>
 </a>
+</p>
 
 <p>
   <a href="https://mariosergiosl.github.io/sys-inspector/">Website</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/releases">Releases</a> &middot; <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">OBS</a> &middot; <a href="https://pypi.org/project/sys-inspector/">PyPI</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Security</a><br>
@@ -47,13 +53,15 @@
   <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7?style=flat-square" alt="13 Linux Distros"></a>
 </p>
 
+<p>
 <a href="https://github.com/mariosergiosl/update_dmi_tag">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/project-update-dmi-tag-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/project-update-dmi-tag-en-light.svg">
-  <img alt="Update DMI Tag" src="../assets/project-update-dmi-tag-en-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-update-dmi-tag-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-update-dmi-tag-en-light.svg">
+  <img alt="Update DMI Tag" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/project-update-dmi-tag-en-dark.svg" width="100%">
 </picture>
 </a>
+</p>
 
 <p>
   <a href="https://github.com/mariosergiosl/update_dmi_tag">Repository</a> &middot; <a href="https://github.com/mariosergiosl/update_dmi_tag/releases">Releases</a> &middot; <a href="https://github.com/mariosergiosl/amibios_dmi">Kernel Module (amibios_dmi)</a><br>
@@ -63,28 +71,28 @@
   <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/platform-SLES%20%7C%20SLED%20%7C%20openSUSE-73ba25?style=flat-square" alt="SUSE Linux"></a>
 </p>
 
-<br>
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/section-03-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/section-03-en-light.svg">
-  <img alt="03 / Tools and Reference Labs" src="../assets/section-03-en-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-03-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-03-en-light.svg">
+  <img alt="03 / Tools and Reference Labs" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/section-03-en-dark.svg" width="100%">
 </picture>
+</p>
 
 <p align="center">
 <a href="https://github.com/mariosergiosl/boot_phase_capture">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-boot-phase-capture-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-boot-phase-capture-en-light.svg">
-  <img alt="boot_phase_capture" src="../assets/repo-boot-phase-capture-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-boot-phase-capture-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-boot-phase-capture-en-light.svg">
+  <img alt="boot_phase_capture" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-boot-phase-capture-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/selinux-avc-audit-analyzer">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-selinux-avc-audit-analyzer-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-selinux-avc-audit-analyzer-en-light.svg">
-  <img alt="selinux-avc-audit-analyzer" src="../assets/repo-selinux-avc-audit-analyzer-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-selinux-avc-audit-analyzer-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-selinux-avc-audit-analyzer-en-light.svg">
+  <img alt="selinux-avc-audit-analyzer" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-selinux-avc-audit-analyzer-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
@@ -92,17 +100,17 @@
 <p align="center">
 <a href="https://github.com/mariosergiosl/memusage">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-memusage-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-memusage-en-light.svg">
-  <img alt="memusage" src="../assets/repo-memusage-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-memusage-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-memusage-en-light.svg">
+  <img alt="memusage" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-memusage-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/uefi-assettag-injector">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-uefi-assettag-injector-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-uefi-assettag-injector-en-light.svg">
-  <img alt="uefi-assettag-injector" src="../assets/repo-uefi-assettag-injector-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-uefi-assettag-injector-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-uefi-assettag-injector-en-light.svg">
+  <img alt="uefi-assettag-injector" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-uefi-assettag-injector-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
@@ -110,17 +118,17 @@
 <p align="center">
 <a href="https://github.com/mariosergiosl/amibios_dmi">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-amibios-dmi-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-amibios-dmi-en-light.svg">
-  <img alt="amibios_dmi" src="../assets/repo-amibios-dmi-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-amibios-dmi-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-amibios-dmi-en-light.svg">
+  <img alt="amibios_dmi" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-amibios-dmi-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/8021x-eap-tls-lab">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-8021x-eap-tls-lab-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-8021x-eap-tls-lab-en-light.svg">
-  <img alt="8021x-eap-tls-lab" src="../assets/repo-8021x-eap-tls-lab-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-8021x-eap-tls-lab-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-8021x-eap-tls-lab-en-light.svg">
+  <img alt="8021x-eap-tls-lab" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-8021x-eap-tls-lab-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
@@ -128,17 +136,17 @@
 <p align="center">
 <a href="https://github.com/mariosergiosl/8021x-eap-tls-ibmtss">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-8021x-eap-tls-ibmtss-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-8021x-eap-tls-ibmtss-en-light.svg">
-  <img alt="8021x-eap-tls-ibmtss" src="../assets/repo-8021x-eap-tls-ibmtss-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-8021x-eap-tls-ibmtss-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-8021x-eap-tls-ibmtss-en-light.svg">
+  <img alt="8021x-eap-tls-ibmtss" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-8021x-eap-tls-ibmtss-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/tpm2-tss-engine">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-tpm2-tss-engine-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-tpm2-tss-engine-en-light.svg">
-  <img alt="tpm2-tss-engine" src="../assets/repo-tpm2-tss-engine-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-tpm2-tss-engine-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-tpm2-tss-engine-en-light.svg">
+  <img alt="tpm2-tss-engine" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-tpm2-tss-engine-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
@@ -146,17 +154,17 @@
 <p align="center">
 <a href="https://github.com/mariosergiosl/obs-sles16">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-obs-sles16-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-obs-sles16-en-light.svg">
-  <img alt="obs-sles16" src="../assets/repo-obs-sles16-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-obs-sles16-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-obs-sles16-en-light.svg">
+  <img alt="obs-sles16" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-obs-sles16-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/obs-sles16-multinode">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-obs-sles16-multinode-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-obs-sles16-multinode-en-light.svg">
-  <img alt="obs-sles16-multinode" src="../assets/repo-obs-sles16-multinode-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-obs-sles16-multinode-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-obs-sles16-multinode-en-light.svg">
+  <img alt="obs-sles16-multinode" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-obs-sles16-multinode-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
@@ -164,17 +172,17 @@
 <p align="center">
 <a href="https://github.com/mariosergiosl/susemanager-client-cleanup">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-susemanager-client-cleanup-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-susemanager-client-cleanup-en-light.svg">
-  <img alt="susemanager-client-cleanup" src="../assets/repo-susemanager-client-cleanup-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-susemanager-client-cleanup-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-susemanager-client-cleanup-en-light.svg">
+  <img alt="susemanager-client-cleanup" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-susemanager-client-cleanup-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/smlm5">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-smlm5-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-smlm5-en-light.svg">
-  <img alt="smlm5" src="../assets/repo-smlm5-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-smlm5-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-smlm5-en-light.svg">
+  <img alt="smlm5" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-smlm5-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
@@ -182,17 +190,17 @@
 <p align="center">
 <a href="https://github.com/mariosergiosl/TimeStamp">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-timestamp-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-timestamp-en-light.svg">
-  <img alt="TimeStamp" src="../assets/repo-timestamp-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-timestamp-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-timestamp-en-light.svg">
+  <img alt="TimeStamp" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-timestamp-en-dark.svg" width="49%">
 </picture>
 </a>
 &nbsp;
 <a href="https://github.com/mariosergiosl/EnvRealm">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/repo-envrealm-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/repo-envrealm-en-light.svg">
-  <img alt="EnvRealm" src="../assets/repo-envrealm-en-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-envrealm-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-envrealm-en-light.svg">
+  <img alt="EnvRealm" src="https://raw.githubusercontent.com/mariosergiosl/.github/main/assets/repo-envrealm-en-dark.svg" width="49%">
 </picture>
 </a>
 </p>
