@@ -67,7 +67,7 @@
       </td>
     </tr>
     <tr>
-      <th align="left" width="25%">DOCUMENTAÇÃO (V2.0.0)</th>
+      <th align="left" width="25%">DOCUMENTAÇÃO (V2.0.1)</th>
       <th align="left" width="25%">GUIAS E REFERÊNCIA</th>
       <th align="left" width="25%">DISTRIBUIÇÃO</th>
       <th align="left" width="25%">GOVERNANÇA</th>
