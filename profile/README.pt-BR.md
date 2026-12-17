@@ -44,13 +44,13 @@
 </p>
 
 <p>
-  <a href="https://mariosergiosl.github.io/sys-inspector/">Website</a> &middot; <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/inicio-rapido.md">Documentação</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/releases">Releases</a> &middot; <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector">OBS</a> &middot; <a href="https://pypi.org/project/sys-inspector/">PyPI</a> &middot; <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/SECURITY.md">Segurança</a><br>
+  <a href="https://mariosergiosl.github.io/sys-inspector/"><img src="https://img.shields.io/badge/Website-sys--inspector-1f242c?style=flat-square&labelColor=161616" alt="Website"></a>
+  <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/inicio-rapido.md"><img src="https://img.shields.io/badge/Docs-v2.0.0-1f242c?style=flat-square&labelColor=161616" alt="Documentation"></a>
   <a href="https://github.com/mariosergiosl/sys-inspector/releases"><img src="https://img.shields.io/github/v/release/mariosergiosl/sys-inspector?style=flat-square&color=5b9bff" alt="Release"></a>
   <a href="https://build.opensuse.org/package/show/home:mariosergiosl:sys-inspector/sys-inspector"><img src="https://build.opensuse.org/projects/home:mariosergiosl:sys-inspector/packages/sys-inspector/badge.svg" alt="OBS Build Status"></a>
   <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&style=flat-square&label=ci" alt="CI"></a>
   <a href="https://pypi.org/project/sys-inspector/"><img src="https://img.shields.io/pypi/v/sys-inspector?style=flat-square" alt="PyPI"></a>
-  <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-2563eb?style=flat-square" alt="AGPL-3.0-only"></a>
-  <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7?style=flat-square" alt="13 Linux Distros"></a>
+  <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/pt-BR/matriz-de-testes.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7?style=flat-square" alt="13 Linux Distros"></a>
 </p>
 
 <p>
@@ -64,10 +64,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/mariosergiosl/update_dmi_tag">Repositório</a> &middot; <a href="https://github.com/mariosergiosl/update_dmi_tag/releases">Releases</a> &middot; <a href="https://github.com/mariosergiosl/amibios_dmi">Módulo de Kernel (amibios_dmi)</a><br>
-  <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/version-2.3.8-5b9bff?style=flat-square" alt="Version 2.3.8"></a>
+  <a href="https://github.com/mariosergiosl/amibios_dmi"><img src="https://img.shields.io/badge/Kernel%20Module-amibios__dmi-1f242c?style=flat-square&labelColor=161616" alt="amibios_dmi"></a>
+  <a href="https://github.com/mariosergiosl/update_dmi_tag/releases"><img src="https://img.shields.io/badge/version-2.3.8-5b9bff?style=flat-square" alt="Version 2.3.8"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.6%2B-2563eb?style=flat-square" alt="Python 3.6+"></a>
-  <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/license-GPL--3.0--only-16a34a?style=flat-square" alt="GPL-3.0-only"></a>
   <a href="https://github.com/mariosergiosl/update_dmi_tag"><img src="https://img.shields.io/badge/platform-SLES%20%7C%20SLED%20%7C%20openSUSE-73ba25?style=flat-square" alt="SUSE Linux"></a>
 </p>
 
