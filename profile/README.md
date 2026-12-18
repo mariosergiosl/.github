@@ -62,12 +62,12 @@
           <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&label=ci" alt="CI"></a>
           <a href="https://pypi.org/project/sys-inspector/"><img src="https://img.shields.io/pypi/v/sys-inspector.svg" alt="PyPI"></a>
           <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-2563eb" alt="AGPL-3.0-only"></a>
-          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7" alt="13 Linux Distros"></a>
+          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/en/test-matrix.md"><img src="https://img.shields.io/badge/OBS%20targets-15%20Linux-a855f7" alt="15 Linux OBS Targets"></a>
         </p>
       </td>
     </tr>
     <tr>
-      <th align="left" width="25%">DOCUMENTATION (V2.0.1)</th>
+      <th align="left" width="25%">DOCUMENTATION (V2.0.2)</th>
       <th align="left" width="25%">GUIDES &amp; REFERENCE</th>
       <th align="left" width="25%">DISTRIBUTION</th>
       <th align="left" width="25%">GOVERNANCE</th>
@@ -88,7 +88,7 @@
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/security-and-auditing.md">Security &amp; Auditing</a><br>
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/api-and-integrations.md">API &amp; Integrations</a><br>
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/teams-and-use-cases.md">Teams &amp; Use Cases</a><br>
-        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/test-matrix.md">Test Matrix (13 Distros)</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/test-matrix.md">Test Matrix (15 OBS Targets)</a><br>
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=en/configuration-and-cli-reference.md">Config &amp; CLI Reference</a>
       </td>
       <td valign="top">

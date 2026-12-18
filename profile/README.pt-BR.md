@@ -62,12 +62,12 @@
           <a href="https://github.com/mariosergiosl/sys-inspector/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/mariosergiosl/sys-inspector/ci.yml?branch=main&label=ci" alt="CI"></a>
           <a href="https://pypi.org/project/sys-inspector/"><img src="https://img.shields.io/pypi/v/sys-inspector.svg" alt="PyPI"></a>
           <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/LICENSE.md"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-2563eb" alt="AGPL-3.0-only"></a>
-          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/pt-BR/matriz-de-testes.md"><img src="https://img.shields.io/badge/distros-13%20Linux-a855f7" alt="13 Linux Distros"></a>
+          <a href="https://github.com/mariosergiosl/sys-inspector/blob/main/docs/pt-BR/matriz-de-testes.md"><img src="https://img.shields.io/badge/OBS%20targets-15%20Linux-a855f7" alt="15 Linux OBS Targets"></a>
         </p>
       </td>
     </tr>
     <tr>
-      <th align="left" width="25%">DOCUMENTAÇÃO (V2.0.1)</th>
+      <th align="left" width="25%">DOCUMENTAÇÃO (V2.0.2)</th>
       <th align="left" width="25%">GUIAS E REFERÊNCIA</th>
       <th align="left" width="25%">DISTRIBUIÇÃO</th>
       <th align="left" width="25%">GOVERNANÇA</th>
@@ -88,7 +88,7 @@
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/seguranca-e-auditoria.md">Segurança e Auditoria</a><br>
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/api-e-integracoes.md">API e Integrações</a><br>
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/equipes-e-casos-de-uso.md">Equipes e Casos de Uso</a><br>
-        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/matriz-de-testes.md">Matriz de Testes (13 Distros)</a><br>
+        <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/matriz-de-testes.md">Matriz de Testes (15 Alvos OBS)</a><br>
         <a href="https://mariosergiosl.github.io/sys-inspector/docs.html?doc=pt-BR/referencia-configuracao-e-cli.md">Referência CLI</a>
       </td>
       <td valign="top">
